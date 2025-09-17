@@ -1,0 +1,208 @@
+{
+  "main": {
+    "id": "118424484f344bf0",
+    "type": "split",
+    "children": [
+      {
+        "id": "dbab1299e4ea81c3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4ee202376609c9e7",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e1c6a370571d7ac7",
+    "type": "split",
+    "children": [
+      {
+        "id": "a70a50fd7cccfe65",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0bb5011eecb6d571",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "2612a298132764a2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "US Government",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e8620147c6ec124f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 261.5
+  },
+  "right": {
+    "id": "04815b2d5ba091e3",
+    "type": "split",
+    "children": [
+      {
+        "id": "d2ab97cb155e78c5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0f1e19bb5a5aaca9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "be97390cf7c2b685",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "41663a2f0794f7da",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "46afcfea0c626154",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "webpage-html-export:Export as HTML": false
+    }
+  },
+  "active": "0bb5011eecb6d571",
+  "lastOpenFiles": [
+    "articles/misc/websites.md",
+    "articles/misc/videos.md",
+    "articles/misc/scriptures.md",
+    "articles/misc/heliosexualism-101.md",
+    "articles/misc/books.md",
+    "articles/people/oficialism/earathostenes.md",
+    "_introduction.md",
+    "articles/cosmos/planets.md",
+    "articles/cosmos/moon-phases.md",
+    "articles/cosmos/moon-ancient-religion.md",
+    "articles/cosmos/moon-eclipses.md",
+    "articles/cosmos/moon-landing.md",
+    "articles/cosmos/firmament.md",
+    "articles/cosmos/moon.md",
+    "articles/FAQ/Horizon-on-Flat-Earth.md",
+    "articles/FAQ/what-about-maps.md",
+    "articles/FAQ/pendulum.md",
+    "articles/FAQ/photos.md",
+    "articles/FAQ/is-FE-a-psyop.md",
+    "articles/FAQ/coriolis.md",
+    "articles/FAQ/edge.md",
+    "articles/FAQ/satellites.md",
+    "articles/FAQ/stars.md",
+    "articles/FAQ/cgi-or-photo.md",
+    "articles/terminology/coulomb's-law.md",
+    "articles/misc/memes.md",
+    "images_dd/Zoom_in_and_show_us_upside_down_boat_GQgjHreXMAAcgFD.jpg",
+    "images_dd/YearsOfNASAballs.jpg",
+    "images_dd/WWW-LetShare.svg",
+    "images_dd/World_map_internet.jpg",
+    "images_dd/Wonderworks_image88.jpg",
+    "images_dd/Wonderworks_image816.jpg",
+    "images_dd/Wonderworks_image762.jpg",
+    "images_dd/Wonderworks_image485.jpg",
+    "images_dd/Wonderworks_image390.jpg",
+    "images_dd/Wonderworks_image384.jpg",
+    "images_dd",
+    "articles",
+    "img"
+  ]
+}
